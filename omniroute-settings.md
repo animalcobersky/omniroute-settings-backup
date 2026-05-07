@@ -23,9 +23,10 @@
 
 | ID | Провайдер | Имя | Активен | Статус | API Key |
 |----|-----------|-----|---------|--------|---------|
-| 010205a9-4a00-4b43-9338-1f58ef51ec3b | kiro | animal.cober1 | ✅ | error (reauth) | sk-1a1488a068d5f248-7a3df3-ba3df149 |
-| 1cdf5710-6cbc-4698-962b-56fb20eea716 | kiro | animal.cober | ✅ | active | sk-1a1488a068d5f248-7a3df3-ba3df149 |
-| 7d157b91-254c-404a-9a4b-225a8aa1f09b | kiro | animal.cober1 ? | ✅ | active | sk-1a1488a068d5f248-7a3df3-ba3df149 |
+| 010205a9-4a00-4b43-9338-1f58ef51ec3b | kiro | animal.cober1 | ✅ | active | sk-1a1488a068d5f248-0dc661-0ce2c2f1 |
+| 1cdf5710-6cbc-4698-962b-56fb20eea716 | kiro | animal.cober | ✅ | active | sk-1a1488a068d5f248-0dc661-0ce2c2f1 |
+| 7d157b91-254c-404a-9a4b-225a8aa1f09b | kiro | animal.cober1 ? | ✅ | active | sk-1a1488a068d5f248-0dc661-0ce2c2f1 |
+| (new) | kiro | ana23stasis | ✅ | active | sk-1a1488a068d5f248-0dc661-0ce2c2f1 |
 | 27a78e84-50b1-4125-a25c-f0978b2e04be | pollinations | Cober | ✅ | untested | (без ключа) |
 
 ---
@@ -34,7 +35,8 @@
 
 | Имя | API Key | Создан |
 |------|---------|--------|
-| Cober new | sk-1a1488a068d5f248-7a3df3-ba3df149 | 2026-05-07 |
+| Cober new | sk-1a1488a068d5f248-0dc661-0ce2c2f1 | 2026-05-07 |
+| Claude Code | sk-1a1488a068d5f248-0dc661-0ce2c2f1 | 2026-05-07 |
 
 ---
 
@@ -144,7 +146,7 @@ curl -X POST http://localhost:20128/api/auth/login \
 ```bash
 curl http://localhost:20128/v1/chat/completions \
   -H "Content-Type: application/json" \
-  -H "Authorization: Bearer sk-1a1488a068d5f248-7a3df3-ba3df149" \
+  -H "Authorization: Bearer sk-1a1488a068d5f248-0dc661-0ce2c2f1" \
   -d '{"model":"pollinations/gemini","messages":[{"role":"user","content":"Привет!"}],"max_tokens":100}'
 ```
 
